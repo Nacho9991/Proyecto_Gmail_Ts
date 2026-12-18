@@ -10,8 +10,8 @@ import { BandejaDeEnviados } from "./BandejaDeEnviados"
 
 export class GestorDeCorreos implements IConsultaCorreos, IGestionBandejas, IRedaccionCorreos {
     private readonly origenes: Map<number, NombreBandeja> = new Map()
-    private readonly bandejas: Record<NombreBandeja, Bandeja> = {  // Ejemplo de composición 
-    [NombreBandeja.ENTRADA]: new BandejaDeEntrada(),               // GestorDeCorreos crea y mantiene sus propias bandejas internas
+    private readonly bandejas: Record<NombreBandeja, Bandeja> = {
+    [NombreBandeja.ENTRADA]: new BandejaDeEntrada(),
     [NombreBandeja.ENVIADOS]: new BandejaDeEnviados(),
     [NombreBandeja.BORRADORES]: new Bandeja(),
     [NombreBandeja.ELIMINADOS]: new Bandeja()
