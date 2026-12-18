@@ -23,7 +23,7 @@ export class Filtro implements IFiltro, ICombinable {
         return this.getPredicado()(correo)
     }
 
-    aplicar(correos: ReadonlyArray<Correo>): ReadonlyArray<Correo> {
+    aplicar(correos: ReadonlyArray<Correo>): ReadonlyArray<Correo> {  // Ejemplo S (responsabilidad unica)
         return correos.filter((correo) => this.evaluar(correo))
     }
 

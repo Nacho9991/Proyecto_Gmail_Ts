@@ -1,5 +1,5 @@
 import type { IContacto } from "./IContacto"
-export class Contacto implements IContacto {
+export class Contacto implements IContacto {  // Ejemplo de implementación, Contacto implementa la interfaz IContacto
     private readonly nombre: string
     private readonly email: string
 

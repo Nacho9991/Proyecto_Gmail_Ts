@@ -20,7 +20,7 @@ export class AgendaContactos implements IConsultaContactos, IAdministracionConta
         return this.getContactos().find((c) => c.getEmail() === this.normalizar(email))
     }
 
-    agregar(contacto: Contacto): boolean {
+    agregar(contacto: Contacto): boolean {   // Ejemplo agregación
         const emailLibre = this.buscarPorEmail(contacto.getEmail()) === undefined
         const puedeAgregar = contacto.esValido() && emailLibre
         puedeAgregar && this.setContactos([...this.getContactos(), contacto])
