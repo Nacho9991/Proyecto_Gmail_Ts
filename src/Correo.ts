@@ -5,8 +5,8 @@ export class Correo {
     private readonly id: number
     private asunto: string
     private cuerpo: string
-    private remitente: Contacto
-    private destinatarios: Contacto[]
+    private remitente: Contacto  // Ejemplo asociación, un correo tiene un remitente que es un contacto
+    private destinatarios: Contacto[]  //[] pueden haber 0 o mas destinatarios, por eso es un array
     private leido: boolean = false
     private favorito: boolean = false
 
